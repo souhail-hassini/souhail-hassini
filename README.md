@@ -46,6 +46,10 @@ Ma formation m'a apporté un socle solide en **algorithmique et programmation** 
 
 **Compétences complémentaires** : modélisation de bases de données (dépendances fonctionnelles, formes normales, entité/association), programmation concurrente (threads POSIX), mesure et analyse de performances.
 
+**Savoir-être** : communication, gestion du stress, esprit d’équipe, rigueur, autonomie.
+
+Mes emplois en parallèle de mes études (réception hôtelière de nuit, préparation de commandes en drive, accueil client) m’ont permis de développer une communication claire avec des clients et des équipes variés, en français comme en anglais, et de rester efficace et serein dans des situations exigeantes.
+
 ---
 
 ### Projets
