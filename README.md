@@ -33,9 +33,11 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 **En apprentissage**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Interfaces humain-machine](https://img.shields.io/badge/Interfaces%20humain--machine-6A1B9A?style=flat-square)
+![Réseaux](https://img.shields.io/badge/R%C3%A9seaux-00695C?style=flat-square)
+![Programmation scientifique](https://img.shields.io/badge/Programmation%20scientifique-1565C0?style=flat-square)
+![AI Fluency](https://img.shields.io/badge/AI%20Fluency-Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Building with the Claude API](https://img.shields.io/badge/Building%20with%20the%20Claude%20API-Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 Modélisation de bases de données (dépendances fonctionnelles, formes normales, entité/association),
 programmation concurrente (threads POSIX), mesure et analyse de performances.
