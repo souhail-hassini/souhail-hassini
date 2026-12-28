@@ -44,7 +44,12 @@ Ma formation m'a apporté un socle solide en **algorithmique et programmation** 
 ![Fortinet Certified Fundamentals](https://img.shields.io/badge/Certified%20Fundamentals%20Cybersecurity-Fortinet-EE3124?style=flat-square&logo=fortinet&logoColor=white)
 ![Microsoft Applied Skills Azure](https://img.shields.io/badge/Applied%20Skills%20Azure-Microsoft-0078D4?style=flat-square)
 
-**Compétences complémentaires** : modélisation de bases de données (dépendances fonctionnelles, formes normales, entité/association), programmation concurrente (threads POSIX), mesure et analyse de performances.
+**Savoir-faire**
+- **Conception logicielle** : programmation orientée objet, UML, principes SOLID, design patterns
+- **Qualité et outillage** : tests unitaires avec JUnit et couverture de code, Git, Maven, méthodes agiles
+- **Algorithmique avancée** : arbres binaires de recherche, arbres rouge-noir et analyse de complexité
+- **Bases de données** : modélisation entité/association, dépendances fonctionnelles, normalisation
+- **Systèmes** : programmation concurrente (threads POSIX), mesure et analyse de performances
 
 **Savoir-être** : communication, gestion du stress, esprit d’équipe, rigueur, autonomie.
 
