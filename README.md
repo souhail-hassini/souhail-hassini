@@ -1,11 +1,11 @@
 ## Souhail Hassini
 
-Étudiant en **3e année de Licence Informatique** à l'Université Le Havre Normandie, je m'intéresse au **développement web**
-et aux **métiers de la donnée** (data analyst, data scientist) : modéliser, interroger et exploiter des données pour en tirer des décisions.
+Étudiant en **3e année de Licence Informatique** à l'Université Le Havre Normandie, je m'oriente vers l'**infrastructure et l'ingénierie logicielle** :
+**DevOps**, **cloud**, **cybersécurité** et **IA engineering**. Mes projets m'ont appris à modéliser des données, à programmer en concurrence et à mesurer des performances.
 
 **Recherche :**
-- un **stage de fin de L3** à partir de **juin 2027** (développement web ou data)
-- une **alternance en Master 1** à partir de **septembre 2027**
+- un **stage de fin de L3** du **28 juin au 28 août 2027**
+- une **alternance en Master** à partir de **septembre 2027**
 
 ---
 
@@ -40,8 +40,6 @@ programmation concurrente (threads POSIX), mesure et analyse de performances.
 
 | Projet | Description | Technologies |
 | --- | --- | --- |
-| [JobTrack](https://github.com/souhail-hassini/jobtrack) | Application web de suivi de candidatures, tableau de bord et export CSV | PHP, SQL, JavaScript |
-| [FitHub](https://github.com/souhail-hassini/fithub) | Carnet d'entraînement musculation et boxe, statistiques et courbes de progression | PHP, SQL, JavaScript |
 | [Coupe du monde féminine de rugby](https://github.com/souhail-hassini/bdd-coupe-du-monde-rugby-feminin) | Base de données de 10 éditions (plus de 17 000 lignes), implantée dans trois SGBD | SQL, PostgreSQL, MySQL, Oracle |
 | [Présidents des États-Unis](https://github.com/souhail-hassini/bdd-web-presidents-usa) | Base de données relationnelle et site web de gestion | PostgreSQL, PHP |
 | [Calendrier puzzle](https://github.com/souhail-hassini/calendrier-puzzle-solveur) | Solveur par backtracking sur bitboards, parallélisé | C, threads POSIX |
