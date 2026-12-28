@@ -38,6 +38,8 @@
 ![Programmation scientifique](https://img.shields.io/badge/Programmation%20scientifique-1565C0?style=flat-square)
 ![AI Fluency](https://img.shields.io/badge/AI%20Fluency-Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Building with the Claude API](https://img.shields.io/badge/Building%20with%20the%20Claude%20API-Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Fortinet Certified Fundamentals](https://img.shields.io/badge/Certified%20Fundamentals%20Cybersecurity-Fortinet-EE3124?style=flat-square&logo=fortinet&logoColor=white)
+![Microsoft Applied Skills Azure](https://img.shields.io/badge/Applied%20Skills%20Azure-Microsoft-0078D4?style=flat-square)
 
 Modélisation de bases de données (dépendances fonctionnelles, formes normales, entité/association),
 programmation concurrente (threads POSIX), mesure et analyse de performances.
