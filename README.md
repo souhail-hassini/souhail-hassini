@@ -1,20 +1,17 @@
-## Salut, moi c'est Souhail 👋
+## Souhail Hassini
 
-Je suis en **3e année de Licence Informatique** à l'Université Le Havre Normandie.
-Ce qui me plaît le plus, c'est comprendre comment les systèmes fonctionnent en coulisses, puis les rendre plus **fiables**, plus **sûrs** et plus **automatisés**. C'est ce qui me pousse vers le **DevOps**, le **cloud**, la **cybersécurité** et l'**IA engineering**.
+Étudiant en **3e année de Licence Informatique** à l'Université Le Havre Normandie, je m'oriente vers les métiers de l'infrastructure et de l'ingénierie logicielle : **DevOps**, **cloud**, **cybersécurité** et **IA engineering**.
 
-Pendant ma licence, j'ai surtout travaillé sur les bases de données (modélisation, normalisation, plusieurs SGBD), la programmation concurrente en C et le développement web et Android. Dans les projets de groupe, je suis souvent celui qui teste, cherche les erreurs et corrige jusqu'à ce que tout fonctionne.
+Ma formation m'a apporté un socle solide en **algorithmique et programmation** (Python, Java, C), en **bases de données et SGBD**, en **systèmes d'exploitation** (Linux) et en **génie logiciel**. Elle couvre aussi le développement web, la théorie des langages, ainsi que les probabilités et statistiques. Elle repose sur une pédagogie par projets en équipe, au cours desquels j'assure régulièrement les phases de test, de débogage et de validation.
 
-### 🎯 Ce que je recherche
+### Recherche
 
-- un **stage de fin de L3** du **28 juin au 28 août 2027**
-- une **alternance en Master** à partir de **septembre 2027**, en DevOps, cloud, cybersécurité ou IA
-
-Si mon profil vous parle, je serai ravi d'échanger avec vous.
+- **Stage de fin de L3** : du 28 juin au 28 août 2027
+- **Alternance en Master** : à partir de septembre 2027, en DevOps, cloud, cybersécurité ou IA
 
 ---
 
-### 🛠️ Compétences
+### Compétences
 
 **Données**
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
@@ -37,7 +34,7 @@ Si mon profil vous parle, je serai ravi d'échanger avec vous.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**En cours d'apprentissage** (cours de L3 et certifications prévues en janvier 2027)
+**En cours d'acquisition** (enseignements de L3 et certifications prévues en janvier 2027)
 
 ![Interfaces humain-machine](https://img.shields.io/badge/Interfaces%20humain--machine-6A1B9A?style=flat-square)
 ![Réseaux](https://img.shields.io/badge/R%C3%A9seaux-00695C?style=flat-square)
@@ -47,22 +44,21 @@ Si mon profil vous parle, je serai ravi d'échanger avec vous.
 ![Fortinet Certified Fundamentals](https://img.shields.io/badge/Certified%20Fundamentals%20Cybersecurity-Fortinet-EE3124?style=flat-square&logo=fortinet&logoColor=white)
 ![Microsoft Applied Skills Azure](https://img.shields.io/badge/Applied%20Skills%20Azure-Microsoft-0078D4?style=flat-square)
 
-Au-delà des outils : modélisation de bases de données (dépendances fonctionnelles, formes normales, entité/association), programmation concurrente avec les threads POSIX, mesure et analyse de performances.
+**Compétences complémentaires** : modélisation de bases de données (dépendances fonctionnelles, formes normales, entité/association), programmation concurrente (threads POSIX), mesure et analyse de performances.
 
 ---
 
-### 🚀 Projets
+### Projets
 
 | Projet | Description | Technologies |
 | --- | --- | --- |
-| [Coupe du monde féminine de rugby](https://github.com/souhail-hassini/bdd-coupe-du-monde-rugby-feminin) | Toute la compétition depuis 1991 : 10 éditions, plus de 17 000 lignes, un modèle en BCNF déployé sur trois SGBD | SQL, PostgreSQL, MySQL, Oracle |
-| [Présidents des États-Unis](https://github.com/souhail-hassini/bdd-web-presidents-usa) | Une base relationnelle des mandats et un site web pour la consulter et la modifier | PostgreSQL, PHP |
-| [Calendrier puzzle](https://github.com/souhail-hassini/calendrier-puzzle-solveur) | Un solveur qui trouve toutes les solutions grâce au backtracking sur bitboards, accéléré par le parallélisme | C, threads POSIX |
-| [Irregular Verbs](https://github.com/souhail-hassini/irregular-verbs-android) | Une application Android pour réviser les verbes irréguliers anglais, avec quiz chronométré et score | Java, Android |
+| [Coupe du monde féminine de rugby](https://github.com/souhail-hassini/bdd-coupe-du-monde-rugby-feminin) | Modélisation de 10 éditions depuis 1991 (plus de 17 000 lignes), normalisation en BCNF et déploiement sur trois SGBD | SQL, PostgreSQL, MySQL, Oracle |
+| [Présidents des États-Unis](https://github.com/souhail-hassini/bdd-web-presidents-usa) | Base de données relationnelle des mandats et application web de consultation et de gestion | PostgreSQL, PHP |
+| [Calendrier puzzle](https://github.com/souhail-hassini/calendrier-puzzle-solveur) | Solveur exhaustif par backtracking sur bitboards, parallélisé avec les threads POSIX | C, threads POSIX |
+| [Irregular Verbs](https://github.com/souhail-hassini/irregular-verbs-android) | Application Android de révision des verbes irréguliers anglais : quiz chronométré et suivi du score | Java, Android |
 
 ---
 
-### 📫 Me contacter
+### Contact
 
-Le plus simple : [LinkedIn](https://www.linkedin.com/in/souhail-hassini-628244222/) ou souhailhassini42@gmail.com.
-Basé au Havre · français et anglais courant.
+[LinkedIn](https://www.linkedin.com/in/souhail-hassini-628244222/) · souhailhassini42@gmail.com · Le Havre, France · Français, anglais courant
