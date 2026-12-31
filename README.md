@@ -28,6 +28,8 @@ Ma formation m'a apporté un socle solide en **algorithmique et programmation** 
 
 **Programmation et outils**
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Make](https://img.shields.io/badge/Make-427819?style=flat-square&logo=gnu&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
@@ -45,12 +47,13 @@ Ma formation m'a apporté un socle solide en **algorithmique et programmation** 
 ![Microsoft Applied Skills Azure](https://img.shields.io/badge/Applied%20Skills%20Azure-Microsoft-0078D4?style=flat-square)
 
 **Savoir-faire**
+
 - **Conception logicielle** : programmation orientée objet, UML, principes SOLID, design patterns
 - **Qualité et outillage** : tests unitaires avec JUnit et couverture de code, Git, Maven, méthodes agiles
 - **Algorithmique avancée** : arbres binaires de recherche, arbres rouge-noir et analyse de complexité
 - **Bases de données** : modélisation entité/association, dépendances fonctionnelles, normalisation
-- **Systèmes** : programmation concurrente (threads POSIX), mesure et analyse de performances
-
+- **Systèmes** : programmation concurrente et distribuée (threads POSIX, processus, mémoire partagée, sémaphores, sockets TCP, signaux), tolérance aux pannes, mesure et analyse de performances
+  
 **Savoir-être** : communication, gestion du stress, esprit d’équipe, rigueur, autonomie.
 
 Mes emplois en parallèle de mes études (réception hôtelière de nuit, préparation de commandes en drive, accueil client) m’ont permis de développer une communication claire avec des clients et des équipes variés, en français comme en anglais, et de rester efficace et serein dans des situations exigeantes.
@@ -62,6 +65,7 @@ Mes emplois en parallèle de mes études (réception hôtelière de nuit, prépa
 | Projet | Description | Technologies |
 | --- | --- | --- |
 | [Coupe du monde féminine de rugby](https://github.com/souhail-hassini/database-coupe-du-monde-rugby-feminin) | Modélisation de 10 éditions depuis 1991 (plus de 17 000 lignes), normalisation en BCNF et déploiement sur trois SGBD | SQL, PostgreSQL, MySQL, Oracle |
+| [Moteur de calcul parallèle et distribué](https://github.com/souhail-hassini/mandelbrot-calcul-parallele) | Rendu vidéo réparti sur threads, processus et machines en réseau, avec tolérance aux pannes : de 7 min 30 à 110 s | C, POSIX, Shell, Makefile |
 | [Présidents des États-Unis](https://github.com/souhail-hassini/bdd-web-presidents-usa) | Base de données relationnelle des mandats et application web de consultation et de gestion | PostgreSQL, PHP |
 | [Calendrier puzzle](https://github.com/souhail-hassini/calendrier-puzzle-solveur) | Solveur exhaustif par backtracking sur bitboards, parallélisé avec les threads POSIX | C, threads POSIX |
 | [Irregular Verbs](https://github.com/souhail-hassini/irregular-verbs-android) | Application Android de révision des verbes irréguliers anglais : quiz chronométré et suivi du score | Java, Android |
