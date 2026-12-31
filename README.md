@@ -61,7 +61,7 @@ Mes emplois en parallèle de mes études (réception hôtelière de nuit, prépa
 
 | Projet | Description | Technologies |
 | --- | --- | --- |
-| [Coupe du monde féminine de rugby](https://github.com/souhail-hassini/bdd-coupe-du-monde-rugby-feminin) | Modélisation de 10 éditions depuis 1991 (plus de 17 000 lignes), normalisation en BCNF et déploiement sur trois SGBD | SQL, PostgreSQL, MySQL, Oracle |
+| [Coupe du monde féminine de rugby](https://github.com/souhail-hassini/database-coupe-du-monde-rugby-feminin) | Modélisation de 10 éditions depuis 1991 (plus de 17 000 lignes), normalisation en BCNF et déploiement sur trois SGBD | SQL, PostgreSQL, MySQL, Oracle |
 | [Présidents des États-Unis](https://github.com/souhail-hassini/bdd-web-presidents-usa) | Base de données relationnelle des mandats et application web de consultation et de gestion | PostgreSQL, PHP |
 | [Calendrier puzzle](https://github.com/souhail-hassini/calendrier-puzzle-solveur) | Solveur exhaustif par backtracking sur bitboards, parallélisé avec les threads POSIX | C, threads POSIX |
 | [Irregular Verbs](https://github.com/souhail-hassini/irregular-verbs-android) | Application Android de révision des verbes irréguliers anglais : quiz chronométré et suivi du score | Java, Android |
