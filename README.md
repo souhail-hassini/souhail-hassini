@@ -34,7 +34,7 @@ Ma formation m'a apporté un socle solide en **algorithmique et programmation** 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-**En cours d'acquisition** (enseignements de L3 et certifications prévues en janvier 2027)
+**En cours d'acquisition** 
 
 ![Interfaces humain-machine](https://img.shields.io/badge/Interfaces%20humain--machine-6A1B9A?style=flat-square)
 ![Réseaux](https://img.shields.io/badge/R%C3%A9seaux-00695C?style=flat-square)
