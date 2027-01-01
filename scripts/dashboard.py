@@ -68,6 +68,8 @@ LOGOS = {  # chemins SVG des logos (Simple Icons, CC0) et couleurs de marque
     'Git': ('M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z', '#F05032'),
     'Bash': ('M21.038,4.9l-7.577-4.498C13.009,0.134,12.505,0,12,0c-0.505,0-1.009,0.134-1.462,0.403L2.961,4.9 C2.057,5.437,1.5,6.429,1.5,7.503v8.995c0,1.073,0.557,2.066,1.462,2.603l7.577,4.497C10.991,23.866,11.495,24,12,24 c0.505,0,1.009-0.134,1.461-0.402l7.577-4.497c0.904-0.537,1.462-1.529,1.462-2.603V7.503C22.5,6.429,21.943,5.437,21.038,4.9z M15.17,18.946l0.013,0.646c0.001,0.078-0.05,0.167-0.111,0.198l-0.383,0.22c-0.061,0.031-0.111-0.007-0.112-0.085L14.57,19.29 c-0.328,0.136-0.66,0.169-0.872,0.084c-0.04-0.016-0.057-0.075-0.041-0.142l0.139-0.584c0.011-0.046,0.036-0.092,0.069-0.121 c0.012-0.011,0.024-0.02,0.036-0.026c0.022-0.011,0.043-0.014,0.062-0.006c0.229,0.077,0.521,0.041,0.802-0.101 c0.357-0.181,0.596-0.545,0.592-0.907c-0.003-0.328-0.181-0.465-0.613-0.468c-0.55,0.001-1.064-0.107-1.072-0.917 c-0.007-0.667,0.34-1.361,0.889-1.8l-0.007-0.652c-0.001-0.08,0.048-0.168,0.111-0.2l0.37-0.236 c0.061-0.031,0.111,0.007,0.112,0.087l0.006,0.653c0.273-0.109,0.511-0.138,0.726-0.088c0.047,0.012,0.067,0.076,0.048,0.151 l-0.144,0.578c-0.011,0.044-0.036,0.088-0.065,0.116c-0.012,0.012-0.025,0.021-0.038,0.028c-0.019,0.01-0.038,0.013-0.057,0.009 c-0.098-0.022-0.332-0.073-0.699,0.113c-0.385,0.195-0.52,0.53-0.517,0.778c0.003,0.297,0.155,0.387,0.681,0.396 c0.7,0.012,1.003,0.318,1.01,1.023C16.105,17.747,15.736,18.491,15.17,18.946z M19.143,17.859c0,0.06-0.008,0.116-0.058,0.145 l-1.916,1.164c-0.05,0.029-0.09,0.004-0.09-0.056v-0.494c0-0.06,0.037-0.093,0.087-0.122l1.887-1.129 c0.05-0.029,0.09-0.004,0.09,0.056V17.859z M20.459,6.797l-7.168,4.427c-0.894,0.523-1.553,1.109-1.553,2.187v8.833 c0,0.645,0.26,1.063,0.66,1.184c-0.131,0.023-0.264,0.039-0.398,0.039c-0.42,0-0.833-0.114-1.197-0.33L3.226,18.64 c-0.741-0.44-1.201-1.261-1.201-2.142V7.503c0-0.881,0.46-1.702,1.201-2.142l7.577-4.498c0.363-0.216,0.777-0.33,1.197-0.33 c0.419,0,0.833,0.114,1.197,0.33l7.577,4.498c0.624,0.371,1.046,1.013,1.164,1.732C21.686,6.557,21.12,6.411,20.459,6.797z', '#4EAA25'),
     'Docker': ('M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z', '#2496ED'),
+    'Rust': ('M23.8346 11.7033l-1.0073-.6236a13.7268 13.7268 0 00-.0283-.2936l.8656-.8069a.3483.3483 0 00-.1154-.578l-1.1066-.414a8.4958 8.4958 0 00-.087-.2856l.6904-.9587a.3462.3462 0 00-.2257-.5446l-1.1663-.1894a9.3574 9.3574 0 00-.1407-.2622l.49-1.0761a.3437.3437 0 00-.0274-.3361.3486.3486 0 00-.3006-.154l-1.1845.0416a6.7444 6.7444 0 00-.1873-.2268l.2723-1.153a.3472.3472 0 00-.417-.4172l-1.1532.2724a14.0183 14.0183 0 00-.2278-.1873l.0415-1.1845a.3442.3442 0 00-.49-.328l-1.076.491c-.0872-.0476-.1742-.0952-.2623-.1407l-.1903-1.1673A.3483.3483 0 0016.256.955l-.9597.6905a8.4867 8.4867 0 00-.2855-.086l-.414-1.1066a.3483.3483 0 00-.5781-.1154l-.8069.8666a9.2936 9.2936 0 00-.2936-.0284L12.2946.1683a.3462.3462 0 00-.5892 0l-.6236 1.0073a13.7383 13.7383 0 00-.2936.0284L9.9803.3374a.3462.3462 0 00-.578.1154l-.4141 1.1065c-.0962.0274-.1903.0567-.2855.086L7.744.955a.3483.3483 0 00-.5447.2258L7.009 2.348a9.3574 9.3574 0 00-.2622.1407l-1.0762-.491a.3462.3462 0 00-.49.328l.0416 1.1845a7.9826 7.9826 0 00-.2278.1873L3.8413 3.425a.3472.3472 0 00-.4171.4171l.2713 1.1531c-.0628.075-.1255.1509-.1863.2268l-1.1845-.0415a.3462.3462 0 00-.328.49l.491 1.0761a9.167 9.167 0 00-.1407.2622l-1.1662.1894a.3483.3483 0 00-.2258.5446l.6904.9587a13.303 13.303 0 00-.087.2855l-1.1065.414a.3483.3483 0 00-.1155.5781l.8656.807a9.2936 9.2936 0 00-.0283.2935l-1.0073.6236a.3442.3442 0 000 .5892l1.0073.6236c.008.0982.0182.1964.0283.2936l-.8656.8079a.3462.3462 0 00.1155.578l1.1065.4141c.0273.0962.0567.1914.087.2855l-.6904.9587a.3452.3452 0 00.2268.5447l1.1662.1893c.0456.088.0922.1751.1408.2622l-.491 1.0762a.3462.3462 0 00.328.49l1.1834-.0415c.0618.0769.1235.1528.1873.2277l-.2713 1.1541a.3462.3462 0 00.4171.4161l1.153-.2713c.075.0638.151.1255.2279.1863l-.0415 1.1845a.3442.3442 0 00.49.327l1.0761-.49c.087.0486.1741.0951.2622.1407l.1903 1.1662a.3483.3483 0 00.5447.2268l.9587-.6904a9.299 9.299 0 00.2855.087l.414 1.1066a.3452.3452 0 00.5781.1154l.8079-.8656c.0972.0111.1954.0203.2936.0294l.6236 1.0073a.3472.3472 0 00.5892 0l.6236-1.0073c.0982-.0091.1964-.0183.2936-.0294l.8069.8656a.3483.3483 0 00.578-.1154l.4141-1.1066a8.4626 8.4626 0 00.2855-.087l.9587.6904a.3452.3452 0 00.5447-.2268l.1903-1.1662c.088-.0456.1751-.0931.2622-.1407l1.0762.49a.3472.3472 0 00.49-.327l-.0415-1.1845a6.7267 6.7267 0 00.2267-.1863l1.1531.2713a.3472.3472 0 00.4171-.416l-.2713-1.1542c.0628-.0749.1255-.1508.1863-.2278l1.1845.0415a.3442.3442 0 00.328-.49l-.49-1.076c.0475-.0872.0951-.1742.1407-.2623l1.1662-.1893a.3483.3483 0 00.2258-.5447l-.6904-.9587.087-.2855 1.1066-.414a.3462.3462 0 00.1154-.5781l-.8656-.8079c.0101-.0972.0202-.1954.0283-.2936l1.0073-.6236a.3442.3442 0 000-.5892zm-6.7413 8.3551a.7138.7138 0 01.2986-1.396.714.714 0 11-.2997 1.396zm-.3422-2.3142a.649.649 0 00-.7715.5l-.3573 1.6685c-1.1035.501-2.3285.7795-3.6193.7795a8.7368 8.7368 0 01-3.6951-.814l-.3574-1.6684a.648.648 0 00-.7714-.499l-1.473.3158a8.7216 8.7216 0 01-.7613-.898h7.1676c.081 0 .1356-.0141.1356-.088v-2.536c0-.074-.0536-.0881-.1356-.0881h-2.0966v-1.6077h2.2677c.2065 0 1.1065.0587 1.394 1.2088.0901.3533.2875 1.5044.4232 1.8729.1346.413.6833 1.2381 1.2685 1.2381h3.5716a.7492.7492 0 00.1296-.0131 8.7874 8.7874 0 01-.8119.9526zM6.8369 20.024a.714.714 0 11-.2997-1.396.714.714 0 01.2997 1.396zM4.1177 8.9972a.7137.7137 0 11-1.304.5791.7137.7137 0 011.304-.579zm-.8352 1.9813l1.5347-.6824a.65.65 0 00.33-.8585l-.3158-.7147h1.2432v5.6025H3.5669a8.7753 8.7753 0 01-.2834-3.348zm6.7343-.5437V8.7836h2.9601c.153 0 1.0792.1772 1.0792.8697 0 .575-.7107.7815-1.2948.7815zm10.7574 1.4862c0 .2187-.008.4363-.0243.651h-.9c-.09 0-.1265.0586-.1265.1477v.413c0 .973-.5487 1.1846-1.0296 1.2382-.4576.0517-.9648-.1913-1.0275-.4717-.2704-1.5186-.7198-1.8436-1.4305-2.4034.8817-.5599 1.799-1.386 1.799-2.4915 0-1.1936-.819-1.9458-1.3769-2.3153-.7825-.5163-1.6491-.6195-1.883-.6195H5.4682a8.7651 8.7651 0 014.907-2.7699l1.0974 1.151a.648.648 0 00.9182.0213l1.227-1.1743a8.7753 8.7753 0 016.0044 4.2762l-.8403 1.8982a.652.652 0 00.33.8585l1.6178.7188c.0283.2875.0425.577.0425.8717zm-9.3006-9.5993a.7128.7128 0 11.984 1.0316.7137.7137 0 01-.984-1.0316zm8.3389 6.71a.7107.7107 0 01.9395-.3625.7137.7137 0 11-.9405.3635z', '#DEA584'),
+    'CUDA': ('M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z', '#76B900'),
 }
 
 MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
@@ -996,8 +998,8 @@ def summary_en(th):
                          ("Location", "anywhere in France · French and English fluent")]),
         ("Projects", [("Rugby World Cup database", "17,149 rows · BCNF · 3 DBMS"), ("Distributed computing engine", "7 min 30 → 110 s, fault tolerant"),
                       ("Vigie, in progress", "monitoring · Docker · CI/CD · Azure")]),
-        ("How I work", [("Curious", "I learn by building real projects"), ("Problem solver", "from a slow render to a 4× speed-up"),
-                        ("Team player", "project lead, in charge of testing")]),
+        ("Skills", [("Databases", "SQL · PostgreSQL · MySQL · Oracle"), ("Systems programming", "C · POSIX threads · TCP sockets · Linux"),
+                    ("Software engineering", "OOP · UML · unit testing with JUnit")]),
     ]
     cw = (W - 36 - 2 * 14) / 3
     for k, (head, items) in enumerate(cols):
@@ -1011,7 +1013,105 @@ def summary_en(th):
             c.t(x + 32, y + 16, b_, th["dim"], 11.5)
     return c.svg("Souhail Hassini, Computer Science undergraduate in France heading towards DevOps, cloud and security. Looking for an internship "
                  "from June 28 to August 28, 2027 and a work-study Master's from September 2027, anywhere in France. Projects: Rugby World Cup "
-                 "database, distributed computing engine, Vigie in progress. Curious, problem solver, team player.")
+                 "database, distributed computing engine, Vigie in progress. Skills: databases, systems programming, software engineering.")
+
+
+# ================================================================ stack + météo (API et automatisation)
+def stack_meteo(th, weather, now):
+    h = 214
+    c = Canvas(th, h)
+    PW = 493
+    # ---- stack
+    c.tile(0, 0, PW, h, "STACK")
+    def logo(x, y, name, learning=False, d=0.0):
+        box = (f'<rect x="{x + .5}" y="{y + .5}" width="45" height="45" rx="9" fill="#151b23" stroke="{th["edge"]}"'
+               + (' stroke-dasharray="3 3"' if learning else "") + '/>')
+        if name in LOGOS:
+            path, col = LOGOS[name]
+            icon = f'<g transform="translate({x + 11} {y + 11})"><path d="{path}" fill="{col}"/></g>'
+        else:
+            icon = f'<text x="{x + 23}" y="{y + 29}" font-family="{SANS}" font-size="15" font-weight="700" fill="#0089D6" text-anchor="middle">Az</text>'
+        c.add(f'<g class="rise" style="animation-delay:{d:.2f}s"' + (' opacity=".75"' if learning else "") + f'>{box}{icon}</g>')
+        c.t(x + 23, y + 62, name, th["dim"] if not learning else th["mut"], 11, anchor="middle")
+    known = ["PostgreSQL", "C", "Rust", "CUDA", "Java", "Python", "Linux", "Git", "Bash"]
+    for k, nm in enumerate(known):
+        r, col = divmod(k, 5)
+        logo(28 + col * 92, 46 + r * 80, nm, False, .1 + k * .05)
+    # ---- météo en direct
+    X = PW + 14
+    c.tile(X, 0, PW, h, "Le Havre, en direct")
+    c.add(f'<circle cx="{X + PW - 116}" cy="23" r="3" fill="{th["acc"]}" class="pulse"/>')
+    c.t(X + PW - 18, 27, f"mis à jour à {now:%H:%M}", th["mut"], 11, anchor="end")
+    if weather:
+        cond = condition(weather)
+        c.t(X + 18, 86, f"{weather['temp']} °C", th["fg"], 34, "700", cls="fade")
+        c.t(X + 122, 76, cond, "#c9d1d9", 14, "500")
+        c.t(X + 122, 94, f"vent {weather['wind']} km/h", th["dim"], 12.5)
+        ix, iy = X + PW - 60, 80
+        if cond == "dégagé":
+            c.add(f'<circle cx="{ix}" cy="{iy - 6}" r="15" fill="{"#f2cc60" if weather["day"] else "#dfe6ee"}"/>')
+        else:
+            c.add(f'<path d="M{ix - 24},{iy} a10,10 0 0 1 2,-19 a14,14 0 0 1 27,-3 a10,10 0 0 1 14,11 a8,8 0 0 1 -2,11 z" fill="#c9d1d9"/>')
+            if cond in ("pluie", "orage", "tempête"):
+                for k in range(5):
+                    x = ix - 16 + k * 8
+                    c.add(f'<line x1="{x}" y1="{iy + 6}" x2="{x - 3}" y2="{iy + 14}" stroke="#58a6ff" stroke-width="2" stroke-linecap="round">'
+                          f'<animateTransform attributeName="transform" type="translate" values="0 -2;-3 8;-3 8" dur="1s" begin="{k * .17:.2f}s" repeatCount="indefinite"/>'
+                          f'<animate attributeName="opacity" values="1;0;0" dur="1s" begin="{k * .17:.2f}s" repeatCount="indefinite"/></line>')
+    else:
+        c.t(X + 18, 86, "Météo indisponible pour le moment", th["dim"], 14)
+    # chaîne : API → Python → GitHub Actions → commit
+    c.add(f'<line x1="{X + 18}" y1="122" x2="{X + PW - 18}" y2="122" stroke="{th["edge"]}"/>')
+    c.t(X + 18, 146, "Comment cette tuile se met à jour", th["dim"], 12)
+    steps = ["API Open-Meteo", "Python", "GitHub Actions", "commit"]
+    x = X + 18
+    for k, nm in enumerate(steps):
+        wpx = len(nm) * 6.9 + 20
+        c.add(f'<rect x="{x:.1f}" y="166" width="{wpx:.1f}" height="26" rx="6" fill="#151b23" stroke="{th["edge"]}"/>')
+        c.t(x + wpx / 2, 183, nm, "#c9d1d9", 12, "500", MONO if nm == "commit" else SANS, "middle")
+        x += wpx
+        if k < len(steps) - 1:
+            d = f"M{x + 3:.1f},179 H{x + 21:.1f}"
+            c.add(f'<path d="{d} m-4,-4 l4,4 l-4,4" stroke="{th["mut"]}" stroke-width="1.4" fill="none"/>')
+            c.add(f'<circle r="2.2" fill="{th["acc"]}"><animateMotion dur="1.4s" begin="{k * .45:.2f}s" repeatCount="indefinite" path="{d}"/></circle>')
+            x += 24
+    return c.svg("Stack : PostgreSQL, C, Rust, CUDA, Java, Python, Linux, Git, Bash. Météo du Havre en direct, "
+                 "récupérée depuis l'API Open-Meteo par un script Python lancé chaque heure par GitHub Actions, qui publie un commit."
+                 + (f" Actuellement {weather['temp']} °C." if weather else ""))
+
+
+# ================================================================ objectifs façon « Milestones » GitHub
+def milestones(th, today, pdata=None):
+    pdata = pdata or {}
+    info = pdata.get("vigie") or {}
+    steps = info.get("steps") or VIGIE
+    v_done, v_tot = sum(1 for _, st in steps if st == "fait"), len(steps)
+    c_done, c_tot = sum(1 for *_, st in CERTS if st == "obtenue"), len(CERTS)
+    def timed(a, b):  # avancement dans le temps, pour stage et alternance
+        if today < a:
+            return 0.0
+        return min(1.0, (today - a).days / max(1, (b - a).days))
+    rows = [("Projet Vigie", "échéance : 28 février 2027", 0, "DevSecOps · Docker · CI/CD · Azure"),
+            ("Certifications", "échéance : 31 janvier 2027", 0, "cloud · cybersécurité · IA"),
+            ("Candidatures en Master", "échéance : 31 mars 2027", timed(date(2027, 2, 1), date(2027, 3, 31)), "DevOps · cloud · cyber"),
+            ("Stage de fin de licence", "du 28 juin au 28 août 2027", timed(date(2027, 6, 28), date(2027, 8, 28)), "9 semaines"),
+            ("Master en alternance", "à partir de septembre 2027", timed(date(2027, 9, 1), date(2029, 8, 31)), "2 ans")]
+    h = 56 + len(rows) * 44 + 8
+    c = Canvas(th, h)
+    c.tile(0, 0, W, h, "FEUILLE DE ROUTE 2027")
+    c.t(W - 18, 27, f'Cap : <tspan fill="{th["fg"]}">ingénieur DevOps, cloud et cybersécurité</tspan>', th["dim"], 12.5, anchor="end")
+    for k, (title, due, pct, meta) in enumerate(rows):
+        y = 48 + k * 44
+        c.add(f'<line x1="0" y1="{y}" x2="{W}" y2="{y}" stroke="{th["edge"]}"/>')
+        done = pct >= 1
+        c.t(18, y + 20, title, th["fg"], 14, "600")
+        # icône calendrier + échéance
+        c.add(f'<g transform="translate(18 {y + 28})"><rect x=".75" y="1.75" width="10.5" height="9.5" rx="1.5" fill="none" stroke="{th["mut"]}" stroke-width="1.2"/>'
+              f'<line x1=".75" y1="4.5" x2="11.25" y2="4.5" stroke="{th["mut"]}" stroke-width="1.2"/></g>')
+        c.t(34, y + 38, due, th["dim"], 11.5)
+        c.t(W - 18, y + 30, meta, th["dim"], 12.5, anchor="end")
+    return c.svg("Objectifs 2027 : projet Vigie avant fin février, certifications en janvier, candidatures en Master avant fin mars, "
+                 "stage du 28 juin au 28 août 2027, Master en alternance à partir de septembre 2027. Cap : ingénieur DevOps, cloud et cybersécurité.")
 
 
 # ================================================================ boutons de contact
@@ -1039,6 +1139,20 @@ def button(label, icon, primary=False, sub=""):
             f'<path d="M{w - 30},{h / 2 + 5} l8,-8 m-6,0 h6 v6" stroke="#9198a1" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
+# ================================================================ version claire (thème clair de GitHub)
+LIGHT = {  # couleurs du thème sombre → équivalents du thème clair (Primer)
+    "#0d1117": "#ffffff", "#151b23": "#f0f3f6", "#30363d": "#d1d9e0", "#e6edf3": "#1f2328", "#c9d1d9": "#31363c",
+    "#9198a1": "#59636e", "#6e7681": "#818b98", "#484f58": "#afb8c1", "#21262d": "#e6eaef", "#3fb950": "#1a7f37",
+    "#2ea043": "#30a14e", "#238636": "#1f883d", "#4493f8": "#0969da", "#1f6feb": "#0969da", "#58a6ff": "#0969da",
+    "#56d364": "#216e39", "#033a16": "#9be9a8", "#196c2e": "#40c463", "#0f1a14": "#dafbe1", "#388bfd1f": "#ddf4ff",
+    "#388bfd14": "#ddf4ff", "#388bfd66": "#54aeff", "#a8b9cc": "#5c6b7a", "#fcc624": "#d4a406", "#dea584": "#b7410e",
+}
+
+
+def to_light(svg):
+    return re.sub(r"#[0-9a-fA-F]{6}(?:[0-9a-fA-F]{2})?\b", lambda m: LIGHT.get(m.group(0).lower(), m.group(0)), svg)
+
+
 # ================================================================ main
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
@@ -1054,17 +1168,19 @@ if __name__ == "__main__":
         pdata = demo_projects(today)
     else:
         tok = os.environ.get("GITHUB_TOKEN")
-        (days, exact), weather, pdata = fetch_days(tok), None, fetch_projects(tok)
+        (days, exact), weather, pdata = fetch_days(tok), fetch_weather(), fetch_projects(tok)
     th = THEMES[a.theme]
     os.makedirs(a.outdir, exist_ok=True)
     for name, content in [("hero.svg", hero(th)), ("contributions.svg", contributions_grid(th, days, exact, today)),
                           ("projet_rugby.svg", projet_svg(th, "rugby", pdata, today)),
                           ("projet_moteur.svg", projet_svg(th, "moteur", pdata, today)),
-                          ("ligne2.svg", ligne2(th, weather, pdata, today)), ("feuille_de_route.svg", roadmap(th, today, pdata)),
+                          ("stack_meteo.svg", stack_meteo(th, weather, now)),
                           # ("btn_cv.svg", button("Télécharger mon CV", "download", True)),  # à réactiver avec le CV
-                          ("solutions.svg", solutions(th)),
-                          ("formation.svg", formation(th, "fr")), ("summary_en.svg", summary_en(th)), ("formation_en.svg", formation(th, "en")),
+                          
+                          
                           ("btn_linkedin.svg", button("LinkedIn", "link", sub="Souhail Hassini")), ("btn_email.svg", button("E-mail", "mail", sub="Me contacter directement"))]:
         with open(os.path.join(a.outdir, name), "w", encoding="utf-8") as f:
             f.write(content)
+        with open(os.path.join(a.outdir, name.replace(".svg", "_light.svg")), "w", encoding="utf-8") as f:
+            f.write(to_light(content))
     print(f"thème {a.theme} : fichiers écrits dans {a.outdir}")
