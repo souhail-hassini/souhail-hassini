@@ -40,7 +40,7 @@ REPOS = {"rugby": "database-coupe-du-monde-rugby-feminin", "moteur": "mandelbrot
 THEMES = {
     "github":   dict(tile="#0d1117", edge="#30363d", acc="#3fb950", acc2="#3fb950", acc3="#3fb950", glow="#0d1117", glow2="#0d1117",
                      fg="#e6edf3", dim="#9198a1", mut="#6e7681", chipbg="#388bfd1f", contrib="ribbon", plain=True, rx=6,
-                     scale=["#151b23", "#033a16", "#196c2e", "#2ea043", "#56d364"]),
+                     scale=["#262c36", "#033a16", "#196c2e", "#2ea043", "#56d364"]),
     "aurora":   dict(tile="#0a0e15", edge="#1c2430", acc="#34d399", acc2="#a7f3d0", acc3="#22d3ee", glow="#10b981", glow2="#0891b2",
                      fg="#eef2f6", dim="#8b98a8", mut="#5f6b7a", chipbg="#ffffff07", contrib="ribbon", grad=True),
     "emeraude": dict(tile="#0f151c", edge="#232c37", acc="#3fb950", acc2="#7ee787", glow="#2ea043", glow2="#1b7c83",
@@ -719,7 +719,7 @@ def contributions_grid(th, days, exact, today, word="SOUHAIL"):
         if n <= 0:
             return 0
         return 1 if n <= q[0] else 2 if n <= q[1] else 3 if n <= q[2] else 4
-    scale = th.get("scale", ["#151b23", "#033a16", "#196c2e", "#2ea043", "#56d364"])
+    scale = ["#262c36", "#033a16", "#196c2e", "#2ea043", "#56d364"]
     s, g = 12, 3
     gx, gy = 118, 56
     # cases du prénom
@@ -1144,9 +1144,15 @@ LIGHT = {  # couleurs du thème sombre → équivalents du thème clair (Primer)
     "#0d1117": "#ffffff", "#151b23": "#f0f3f6", "#30363d": "#d1d9e0", "#e6edf3": "#1f2328", "#c9d1d9": "#31363c",
     "#9198a1": "#59636e", "#6e7681": "#818b98", "#484f58": "#afb8c1", "#21262d": "#e6eaef", "#3fb950": "#1a7f37",
     "#2ea043": "#30a14e", "#238636": "#1f883d", "#4493f8": "#0969da", "#1f6feb": "#0969da", "#58a6ff": "#0969da",
-    "#56d364": "#216e39", "#033a16": "#9be9a8", "#196c2e": "#40c463", "#0f1a14": "#dafbe1", "#388bfd1f": "#ddf4ff",
+    "#56d364": "#216e39", "#262c36": "#ebedf0", "#033a16": "#9be9a8", "#196c2e": "#40c463", "#0f1a14": "#dafbe1", "#388bfd1f": "#ddf4ff",
     "#388bfd14": "#ddf4ff", "#388bfd66": "#54aeff", "#a8b9cc": "#5c6b7a", "#fcc624": "#d4a406", "#dea584": "#b7410e",
 }
+
+
+def neutral(svg):
+    """Fonds transparents : les tuiles prennent la couleur de la page, quel que soit le thème GitHub."""
+    svg = svg.replace('fill="#0d1117" stroke="#30363d"', 'fill="none" stroke="#30363d"')
+    return svg.replace('fill="#151b23"', 'fill="#8b949e" fill-opacity=".07"')
 
 
 def to_light(svg):
@@ -1179,6 +1185,7 @@ if __name__ == "__main__":
                           
                           
                           ("btn_linkedin.svg", button("LinkedIn", "link", sub="Souhail Hassini")), ("btn_email.svg", button("E-mail", "mail", sub="Me contacter directement"))]:
+        content = neutral(content)
         with open(os.path.join(a.outdir, name), "w", encoding="utf-8") as f:
             f.write(content)
         with open(os.path.join(a.outdir, name.replace(".svg", "_light.svg")), "w", encoding="utf-8") as f:
