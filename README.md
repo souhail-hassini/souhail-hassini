@@ -1,77 +1,43 @@
-## Souhail Hassini
+<img src="docs/hero.svg" alt="Souhail Hassini – Étudiant en L3 Informatique – Stage du 28/06 au 28/08/2027, alternance Master dès septembre 2027, mobile partout en France, français et anglais courants" width="100%">
 
-Étudiant en **3e année de Licence Informatique** à l'Université Le Havre Normandie, je m'oriente vers les métiers de l'infrastructure et de l'ingénierie logicielle : **DevOps**, **cloud**, **cybersécurité** et **IA engineering**.
+<img src="docs/contributions.svg" alt="Calendrier de contributions GitHub, où mon prénom se dessine" width="100%">
 
-Ma formation m'a apporté un socle solide en **algorithmique et programmation** (Python, Java, C), en **bases de données et SGBD**, en **systèmes d'exploitation** (Linux) et en **génie logiciel**. Elle couvre aussi le développement web, la théorie des langages, ainsi que les probabilités et statistiques. Elle repose sur une pédagogie par projets en équipe, au cours desquels j'assure régulièrement les phases de test, de débogage et de validation.
+<a href="https://github.com/souhail-hassini/database-coupe-du-monde-rugby-feminin"><img src="docs/projet_rugby.svg" alt="Coupe du monde féminine de rugby : base de données de 10 éditions, 17 149 lignes, 8 tables en BCNF, 3 SGBD" width="49%"></a>
+<a href="https://github.com/souhail-hassini/mandelbrot-calcul-parallele"><img src="docs/projet_moteur.svg" alt="Moteur de calcul distribué en C : 110 s au lieu de 7 min 30" width="49%"></a>
 
-### Recherche
+<img src="docs/ligne2.svg" alt="Projet Vigie en construction, stack technique, ce que je recherche" width="100%">
 
-- **Stage de fin de L3** : du 28 juin au 28 août 2027
-- **Alternance en Master** : à partir de septembre 2027, en DevOps, cloud, cybersécurité ou IA
+<img src="docs/solutions.svg" alt="Un problème, une solution : exemples concrets tirés de mes projets ; toujours en apprentissage : Docker, Azure, CI/CD" width="100%">
 
----
+<img src="docs/feuille_de_route.svg" alt="Objectifs 2027 en graphe git : branche Vigie, branche certifications, stage puis Master en alternance" width="100%">
 
-### Compétences
+<p align="center">
+  <a href="https://www.linkedin.com/in/souhail-hassini-628244222/"><img src="docs/btn_linkedin.svg" alt="LinkedIn" height="56"></a>&nbsp;
+  <a href="mailto:souhailhassini42@gmail.com"><img src="docs/btn_email.svg" alt="E-mail" height="56"></a>
+</p>
 
-**Données**
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+<details>
+<summary><b>Formation et projets</b></summary>
 
-**Web**
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<br>
 
-**Programmation et outils**
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Make](https://img.shields.io/badge/Make-427819?style=flat-square&logo=gnu&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<img src="docs/formation.svg" alt="Graphe de mon parcours, de mes projets et de mes compétences, puis de mes certifications prévues" width="100%">
 
-**En cours d'acquisition** 
+<p align="center"><b>Dépôts :</b> <a href="https://github.com/souhail-hassini/calendrier-puzzle-solveur">Calendrier puzzle</a> · <a href="https://github.com/souhail-hassini/irregular-verbs-android">Irregular Verbs</a> · <a href="https://github.com/souhail-hassini/bdd-web-presidents-usa">Présidents des USA</a> · <a href="https://github.com/souhail-hassini/database-coupe-du-monde-rugby-feminin">Coupe du monde rugby</a> · <a href="https://github.com/souhail-hassini/mandelbrot-calcul-parallele">Moteur distribué</a></p>
 
-![Interfaces humain-machine](https://img.shields.io/badge/Interfaces%20humain--machine-6A1B9A?style=flat-square)
-![Réseaux](https://img.shields.io/badge/R%C3%A9seaux-00695C?style=flat-square)
-![Programmation scientifique](https://img.shields.io/badge/Programmation%20scientifique-1565C0?style=flat-square)
-![AI Fluency](https://img.shields.io/badge/AI%20Fluency-Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Building with the Claude API](https://img.shields.io/badge/Building%20with%20the%20Claude%20API-Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Fortinet Certified Fundamentals](https://img.shields.io/badge/Certified%20Fundamentals%20Cybersecurity-Fortinet-EE3124?style=flat-square&logo=fortinet&logoColor=white)
-![Microsoft Applied Skills Azure](https://img.shields.io/badge/Applied%20Skills%20Azure-Microsoft-0078D4?style=flat-square)
+</details>
 
-**Savoir-faire**
+<details>
+<summary><b>English version</b></summary>
 
-- **Conception logicielle** : programmation orientée objet, UML, principes SOLID, design patterns
-- **Qualité et outillage** : tests unitaires avec JUnit et couverture de code, Git, Maven, méthodes agiles
-- **Algorithmique avancée** : arbres binaires de recherche, arbres rouge-noir et analyse de complexité
-- **Bases de données** : modélisation entité/association, dépendances fonctionnelles, normalisation
-- **Systèmes** : programmation concurrente et distribuée (threads POSIX, processus, mémoire partagée, sémaphores, sockets TCP, signaux), tolérance aux pannes, mesure et analyse de performances
-  
-**Savoir-être** : communication, gestion du stress, esprit d’équipe, rigueur, autonomie.
+<br>
 
-Mes emplois en parallèle de mes études (réception hôtelière de nuit, préparation de commandes en drive, accueil client) m’ont permis de développer une communication claire avec des clients et des équipes variés, en français comme en anglais, et de rester efficace et serein dans des situations exigeantes.
+<img src="docs/summary_en.svg" alt="Souhail Hassini, Computer Science undergraduate in France: looking for an internship (June 28 – August 28, 2027) and a work-study Master's from September 2027, anywhere in France; projects; how I work" width="100%">
 
----
+<img src="docs/formation_en.svg" alt="Graph of my path, projects and skills, then my planned certifications" width="100%">
 
-### Projets
+<p align="center"><b>Repositories:</b> <a href="https://github.com/souhail-hassini/calendrier-puzzle-solveur">Calendar puzzle</a> · <a href="https://github.com/souhail-hassini/irregular-verbs-android">Irregular Verbs</a> · <a href="https://github.com/souhail-hassini/bdd-web-presidents-usa">US Presidents</a> · <a href="https://github.com/souhail-hassini/database-coupe-du-monde-rugby-feminin">Rugby World Cup DB</a> · <a href="https://github.com/souhail-hassini/mandelbrot-calcul-parallele">Distributed engine</a> · Vigie (in progress)</p>
 
-| Projet | Description | Technologies |
-| --- | --- | --- |
-| [Coupe du monde féminine de rugby](https://github.com/souhail-hassini/database-coupe-du-monde-rugby-feminin) | Modélisation de 10 éditions depuis 1991 (plus de 17 000 lignes), normalisation en BCNF et déploiement sur trois SGBD | SQL, PostgreSQL, MySQL, Oracle |
-| [Moteur de calcul parallèle et distribué](https://github.com/souhail-hassini/mandelbrot-calcul-parallele) | Rendu vidéo réparti sur threads, processus et machines en réseau, avec tolérance aux pannes : de 7 min 30 à 110 s | C, POSIX, Shell, Makefile |
-| [Présidents des États-Unis](https://github.com/souhail-hassini/bdd-web-presidents-usa) | Base de données relationnelle des mandats et application web de consultation et de gestion | PostgreSQL, PHP |
-| [Calendrier puzzle](https://github.com/souhail-hassini/calendrier-puzzle-solveur) | Solveur exhaustif par backtracking sur bitboards, parallélisé avec les threads POSIX | C, threads POSIX |
-| [Irregular Verbs](https://github.com/souhail-hassini/irregular-verbs-android) | Application Android de révision des verbes irréguliers anglais : quiz chronométré et suivi du score | Java, Android |
+</details>
 
----
-
-### Contact
-
-[LinkedIn](https://www.linkedin.com/in/souhail-hassini-628244222/) · souhailhassini42@gmail.com · Le Havre, France · Français, anglais courant
+<p align="center"><sub>Cette page se met à jour automatiquement toutes les heures grâce à GitHub Actions.</sub></p>
