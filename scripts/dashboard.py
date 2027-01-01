@@ -1053,11 +1053,11 @@ def stack_meteo(th, weather, now):
         else:
             c.add(f'<path d="M{ix - 24},{iy} a10,10 0 0 1 2,-19 a14,14 0 0 1 27,-3 a10,10 0 0 1 14,11 a8,8 0 0 1 -2,11 z" fill="#c9d1d9"/>')
             if cond in ("pluie", "orage", "tempête"):
-                for k in range(5):
-                    x = ix - 16 + k * 8
-                    c.add(f'<line x1="{x}" y1="{iy + 6}" x2="{x - 3}" y2="{iy + 14}" stroke="#58a6ff" stroke-width="2" stroke-linecap="round">'
-                          f'<animateTransform attributeName="transform" type="translate" values="0 -2;-3 8;-3 8" dur="1s" begin="{k * .17:.2f}s" repeatCount="indefinite"/>'
-                          f'<animate attributeName="opacity" values="1;0;0" dur="1s" begin="{k * .17:.2f}s" repeatCount="indefinite"/></line>')
+                for k in range(7):
+                    x = ix - 20 + k * 6.5
+                    c.add(f'<line x1="{x:.1f}" y1="{iy + 5}" x2="{x - 3:.1f}" y2="{iy + 15}" stroke="#58a6ff" stroke-width="2.2" stroke-linecap="round" opacity="0">'
+                          f'<animateTransform attributeName="transform" type="translate" values="0 -3;-4 16" dur="1.1s" begin="{k * .15:.2f}s" repeatCount="indefinite"/>'
+                          f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.75;1" dur="1.1s" begin="{k * .15:.2f}s" repeatCount="indefinite"/></line>')
     else:
         c.t(X + 18, 86, "Météo indisponible pour le moment", th["dim"], 14)
     # chaîne : API → Python → GitHub Actions → commit
